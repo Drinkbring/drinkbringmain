@@ -8,21 +8,49 @@
   "region": "Islay, Scotland",
   "format": "Gift tin of 3 miniatures",
   "contents": [
-    { "name": "TODO: confirm miniature 1", "volume_cl": 5, "abv": null },
-    { "name": "TODO: confirm miniature 2", "volume_cl": 5, "abv": null },
-    { "name": "TODO: confirm miniature 3", "volume_cl": 5, "abv": null }
+    {
+      "name": "Smokehead Islay Single Malt",
+      "volume_cl": 5,
+      "abv": 43,
+      "beverage": "Peated Islay single malt Scotch whisky",
+      "notes": "The original Smokehead: peat smoke, sea salt and spice"
+    },
+    {
+      "name": "Smokehead High Voltage",
+      "volume_cl": 5,
+      "abv": 58,
+      "beverage": "Peated Islay single malt Scotch whisky, high strength",
+      "notes": "Intensely peaty and smoky, bottled at a higher strength"
+    },
+    {
+      "name": "Smokehead Rum Rebel",
+      "volume_cl": 5,
+      "abv": 46,
+      "beverage": "Peated Islay single malt Scotch whisky, Caribbean rum cask finish",
+      "notes": "Smoky Islay malt finished in Caribbean rum casks for added sweetness"
+    }
   ],
   "price": null,
   "currency": "GBP",
   "age_restricted": true,
   "minimum_age": 18,
   "short_description": "Three peated Islay single malt miniatures from Smokehead in a collectible gift tin.",
-  "description": "Smokehead is a bold, heavily peated single malt from Islay, known for its intense smoke, brine and spice. This Triple Mini Tin brings together three miniatures from the range in one gift tin, so you can taste them side by side or give someone a smoky introduction to Islay whisky.",
-  "tasting_notes": {
-    "nose": "Peat smoke, sea salt, citrus peel",
-    "palate": "Bonfire smoke, black pepper, sweet malt, a touch of fruit",
-    "finish": "Long, smoky and warming"
+  "description": "Smokehead is a bold, heavily peated single malt from Islay. This gift tin holds three 5cl miniatures from the range: the original Smokehead, the high-strength High Voltage and the rum-cask-finished Rum Rebel. Taste them side by side, or give someone a smoky introduction to Islay whisky.",
+  "tags": [
+    "whisky",
+    "single malt",
+    "islay",
+    "peated",
+    "smoky",
+    "miniatures",
+    "gift",
+    "tasting set"
+  ],
+  "status": "draft",
+  "dimensions_mm": {
+    "height": 157,
+    "width": 45,
+    "depth": 225
   },
-  "tags": ["whisky", "single malt", "islay", "peated", "smoky", "miniatures", "gift", "tasting set"],
-  "status": "draft"
+  "abv_note": "ABV varies by bottle (43%, 58%, 46%); check against stock received."
 }
